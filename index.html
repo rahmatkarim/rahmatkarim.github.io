@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        RahmatDev | Professional Landing Page
+    </title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+
+        /* ================= GLOBAL ================= */
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html{
+            scroll-behavior: smooth;
+        }
+
+        body{
+            font-family: 'Poppins', sans-serif;
+            background: #f5f7fb;
+            overflow-x: hidden;
+        }
+
+        section{
+            padding: 100px 0;
+        }
+
+        /* ================= NAVBAR ================= */
+
+        .navbar{
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 15px 0;
+        }
+
+        .navbar-brand{
+            font-size: 30px;
+            font-weight: 700;
+            color: white !important;
+        }
+
+        .nav-link{
+            color: white !important;
+            margin-left: 18px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover{
+            color: #38bdf8 !important;
+        }
+
+        /* ================= HERO ================= */
+
+        .hero{
+            min-height: 100vh;
+
+            display: flex;
+            align-items: center;
+
+            background:
+                linear-gradient(
+                    rgba(0,0,0,0.7),
+                    rgba(0,0,0,0.8)
+                ),
+                url('https://images.wallpapersden.com/image/download/programming-coding-language_bGhpbm6UmZqaraWkpJRmbmdlrWZlbWU.jpg');
+
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+
+            color: white;
+        }
+
+        .hero h1{
+            font-size: 70px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .hero span{
+            color: #38bdf8;
+        }
+
+        .hero p{
+            margin-top: 20px;
+            font-size: 18px;
+            color: #d1d5db;
+            max-width: 600px;
+        }
+
+        .btn-main{
+            background: #0d6efd;
+            color: white;
+            border: none;
+
+            padding: 13px 35px;
+            border-radius: 50px;
+
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn-main:hover{
+            background: #0b5ed7;
+            transform: translateY(-5px);
+        }
+
+        /* ================= SECTION TITLE ================= */
+
+        .section-title{
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2{
+            font-size: 45px;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .section-title p{
+            color: #64748b;
+            margin-top: 10px;
+        }
+
+        /* ================= SERVICES ================= */
+
+        .service-card{
+            background: white;
+
+            border-radius: 25px;
+            overflow: hidden;
+
+            box-shadow:
+                0 10px 30px rgba(0,0,0,0.08);
+
+            transition: 0.4s;
+
+            height: 100%;
+        }
+
+        .service-card:hover{
+            transform: translateY(-10px);
+        }
+
+        .service-card img{
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+        }
+
+        .service-content{
+            padding: 30px;
+        }
+
+        .service-content i{
+            width: 70px;
+            height: 70px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: #e0f2fe;
+            color: #0284c7;
+
+            border-radius: 50%;
+            font-size: 28px;
+
+            margin-bottom: 20px;
+        }
+
+        .service-content h4{
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .service-content p{
+            color: #64748b;
+            margin-bottom: 25px;
+        }
+
+        /* ================= TESTIMONIAL ================= */
+
+        #testimonials{
+            background:
+                linear-gradient(
+                    135deg,
+                    #000814,
+                    #001d3d,
+                    #003566
+                );
+
+            color: white;
+
+            border-radius: 30px;
+
+            padding: 80px 40px;
+
+            margin-top: 70px;
+            margin-bottom: 70px;
+
+            overflow: hidden;
+        }
+
+        .testi-title{
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .testi-title h2{
+            font-size: 50px;
+            font-weight: 700;
+        }
+
+        .testi-title p{
+            color: #d6d6d6;
+            margin-top: 10px;
+        }
+
+        .carousel-inner{
+            min-height: 450px;
+
+            display: flex;
+            align-items: center;
+        }
+
+        .carousel-item{
+            padding: 20px 0;
+        }
+
+        .testi-card{
+            width: 360px;
+
+            background: white;
+            color: black;
+
+            border-radius: 25px;
+
+            padding: 40px 30px;
+
+            text-align: center;
+
+            margin: auto;
+
+            box-shadow:
+                0 10px 30px rgba(0,0,0,0.2);
+        }
+
+            .testi-card img{
+                width: 180px;
+                height: 180px;
+
+                object-fit: cover;
+                object-position: center top;
+
+                transform: scale(1.1);
+
+                border-radius: 50%;
+
+                border: 5px solid #0d6efd;
+
+                margin-bottom: 20px;
+
+                box-shadow:
+                    0 8px 20px rgba(0,0,0,0.25);
+        }
+
+        .testi-card h4{
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .stars{
+            color: gold;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        .testi-card p{
+            color: #777;
+            font-size: 16px;
+        }
+
+        .carousel-control-prev,
+        .carousel-control-next{
+            width: 10%;
+        }
+
+        .carousel-control-prev-icon,
+        .carousel-control-next-icon{
+            background-color: #0d6efd;
+
+            border-radius: 50%;
+            padding: 20px;
+        }
+
+        /* ================= PRICING ================= */
+
+        #pricing{
+            padding-top: 20px;
+        }
+
+        .pricing-card{
+            background: white;
+
+            border-radius: 25px;
+
+            padding: 45px 35px;
+
+            text-align: center;
+
+            border: 3px solid #0d6efd;
+
+            box-shadow:
+                0 10px 30px rgba(0,0,0,0.08);
+
+            transition: 0.4s;
+
+            height: 100%;
+        }
+
+        .pricing-card:hover{
+            transform: translateY(-10px);
+        }
+
+        .pricing-card h4{
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .pricing-card h3{
+            font-size: 55px;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .pricing-card span{
+            font-size: 18px;
+            color: #64748b;
+        }
+
+        .pricing-card ul{
+            list-style: none;
+            padding: 0;
+            margin: 30px 0;
+        }
+
+        .pricing-card ul li{
+            margin-bottom: 15px;
+            color: #475569;
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer{
+            background: #020617;
+            color: white;
+
+            padding: 50px 0;
+        }
+
+        footer i{
+            font-size: 22px;
+            margin: 0 12px;
+            transition: 0.3s;
+        }
+
+        footer i:hover{
+            color: #38bdf8;
+            transform: translateY(-5px);
+        }
+
+        /* ================= DARK MODE ================= */
+
+        .dark-mode{
+            background: #020617;
+            color: white;
+        }
+
+        .dark-mode .service-card,
+        .dark-mode .pricing-card{
+            background: #1e293b;
+            color: white;
+        }
+
+        .dark-mode .service-content p,
+        .dark-mode .pricing-card ul li,
+        .dark-mode .section-title p{
+            color: #cbd5e1;
+        }
+
+        .dark-mode .section-title h2,
+        .dark-mode .pricing-card h3{
+            color: white;
+        }
+
+        /* ================= TOP BUTTON ================= */
+
+        #topBtn{
+            position: fixed;
+
+            bottom: 20px;
+            right: 20px;
+
+            width: 50px;
+            height: 50px;
+
+            border-radius: 50%;
+
+            display: none;
+        }
+
+        /* ================= RESPONSIVE ================= */
+
+        @media(max-width:768px){
+
+            .hero{
+                text-align: center;
+            }
+
+            .hero h1{
+                font-size: 45px;
+            }
+
+            .testi-title h2{
+                font-size: 35px;
+            }
+
+            .testi-card{
+                width: 100%;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+
+        <div class="container">
+
+            <a class="navbar-brand"
+               href="#">
+
+                RKDev
+
+            </a>
+
+            <button class="navbar-toggler"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end"
+                 id="navbarNav">
+
+                <ul class="navbar-nav align-items-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="#">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="#services">
+                            Layanan
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="#pricing">
+                            Pricing
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="#testimonials">
+                            Testimoni
+                        </a>
+                    </li>
+
+                    <li class="nav-item ms-3">
+
+                        <button class="btn btn-light btn-sm"
+                                onclick="toggleDark()"
+                                id="darkBtn">
+
+                            🌙
+
+                        </button>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-7">
+
+                    <h1>
+                        Selamat Datang di
+                        <span>Website Kami</span>
+                    </h1>
+
+                    <p>
+                        kami memberikan layanan terbaik untuk kebutuhan anda.
+                    </p>
+
+                    <div class="mt-4">
+
+                        <a href="#services"
+                           class="btn btn-main">
+
+                            Pelajari Lebih Lanjut
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+
+    <section id="services">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>
+                    Layanan Kami
+                </h2>
+
+                <p>
+                    Solusi digital modern dan profesional
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!-- WEB DEVELOPMENT -->
+
+                <div class="col-md-4">
+
+                    <div class="service-card">
+
+                        <img src="https://www.simplilearn.com/ice9/free_resources_article_thumb/is_web_development_good_career.jpg">
+
+                        <div class="service-content">
+
+                            <i class="fas fa-code"></i>
+
+                            <h4>
+                                Web Development
+                            </h4>
+
+                            <p>
+                                Website modern, cepat,
+                                responsive, dan profesional.
+                            </p>
+
+                            <button class="btn btn-main">
+                                Detail
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- MOBILE -->
+
+                <div class="col-md-4">
+
+                    <div class="service-card">
+
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_DDmXKfe6XvwirSaNIgqJ1jsEb5RvO-4ZPA&s">
+
+                        <div class="service-content">
+
+                            <i class="fas fa-mobile-alt"></i>
+
+                            <h4>
+                                Mobile Friendly
+                            </h4>
+
+                            <p>
+                                Responsive di semua device
+                                dan ukuran layar.
+                            </p>
+
+                            <button class="btn btn-main">
+                                Detail
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- SECURITY -->
+
+                <div class="col-md-4">
+
+                    <div class="service-card">
+
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH7lHfD6AfWCGc9RDG6kjdSvID3YIl3bZ73jNCTrKw&s">
+
+                        <div class="service-content">
+
+                            <i class="fas fa-shield-alt"></i>
+
+                            <h4>
+                                Security System
+                            </h4>
+
+                            <p>
+                                Perlindungan sistem
+                                dengan keamanan terbaik.
+                            </p>
+
+                            <button class="btn btn-main">
+                                Detail
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= TESTIMONIAL ================= -->
+
+    <section id="testimonials"
+             class="container">
+
+        <div class="testi-title">
+
+            <h2>
+                Testimoni Pengguna
+            </h2>
+
+            <p>
+                Apa kata mereka tentang layanan kami
+            </p>
+
+        </div>
+
+        <div id="carouselTesti"
+             class="carousel slide"
+             data-bs-ride="carousel">
+
+            <div class="carousel-inner">
+
+                <!-- ITEM 1 -->
+
+                <div class="carousel-item active">
+
+                    <div class="d-flex justify-content-center align-items-center">
+
+                        <div class="testi-card">
+
+                            <img src="asset/img/moh.azmul.jpeg">
+
+                            <h4>
+                                moh.azmul
+                            </h4>
+
+                            <div class="stars">
+                                ★★★★★
+                            </div>
+
+                            <p>
+                                "Website sangat modern dan profesional."
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- ITEM 2 -->
+
+                <div class="carousel-item">
+
+                    <div class="d-flex justify-content-center align-items-center">
+
+                        <div class="testi-card">
+
+                            <img src="asset/img/risat.jpeg">
+                            <h4>
+                                risat temher
+                            </h4>
+
+                            <div class="stars">
+                                ★★★★★
+                            </div>
+
+                            <p>
+                                "Desain sangat keren dan responsive."
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- ITEM 3 -->
+
+                <div class="carousel-item">
+
+                    <div class="d-flex justify-content-center align-items-center">
+
+                        <div class="testi-card">
+
+                            <img src="asset/img/sayuti.jpeg">
+
+                            <h4>
+                                sayuti
+                            </h4>
+
+                            <div class="stars">
+                                ★★★★★
+                            </div>
+
+                            <p>
+                                "Pelayanan terbaik dan sangat memuaskan."
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- BUTTON PREV -->
+
+            <button class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#carouselTesti"
+                    data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon"></span>
+
+            </button>
+
+            <!-- BUTTON NEXT -->
+
+            <button class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#carouselTesti"
+                    data-bs-slide="next">
+
+                <span class="carousel-control-next-icon"></span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PRICING ================= -->
+
+    <section id="pricing">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <h2>
+                    Pricing Plan
+                </h2>
+
+                <p>
+                    Pilih paket terbaik sesuai kebutuhan
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!-- BASIC -->
+
+                <div class="col-md-4">
+
+                    <div class="pricing-card">
+
+                        <h4>
+                            Basic
+                        </h4>
+
+                        <h3>
+                            $19.99
+                        </h3>
+
+                        <span>
+                            /bulan
+                        </span>
+
+                        <ul>
+
+                            <li>✔ Fitur 1</li>
+                            <li>✔ Fitur 2</li>
+                            <li>✔ Fitur 3</li>
+
+                        </ul>
+
+                        <button class="btn btn-main w-100">
+                            Pilih Paket
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- PREMIUM -->
+
+                <div class="col-md-4">
+
+                    <div class="pricing-card">
+
+                        <h4>
+                            Premium
+                        </h4>
+
+                        <h3>
+                            $29.99
+                        </h3>
+
+                        <span>
+                            /bulan
+                        </span>
+
+                        <ul>
+
+                            <li>✔ Fitur 1</li>
+                            <li>✔ Fitur 2</li>
+                            <li>✔ Fitur 3</li>
+
+                        </ul>
+
+                        <button class="btn btn-main w-100">
+                            Pilih Paket
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- PRO -->
+
+                <div class="col-md-4">
+
+                    <div class="pricing-card">
+
+                        <h4>
+                            Pro
+                        </h4>
+
+                        <h3>
+                            $49.99
+                        </h3>
+
+                        <span>
+                            /bulan
+                        </span>
+
+                        <ul>
+
+                            <li>✔ Fitur 1</li>
+                            <li>✔ Fitur 2</li>
+                            <li>✔ Fitur 3</li>
+
+                        </ul>
+
+                        <button class="btn btn-main w-100">
+                            Pilih Paket
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="text-center">
+
+        <div class="container">
+
+            <h4 class="mb-3">
+                RKDev
+            </h4>
+
+            <div class="mt-4">
+
+                <a href="#"
+                   class="text-light">
+
+                    <i class="fab fa-facebook"></i>
+
+                </a>
+
+                <a href="#"
+                   class="text-light">
+
+                    <i class="fab fa-twitter"></i>
+
+                </a>
+
+                <a href="#"
+                   class="text-light">
+
+                    <i class="fab fa-instagram"></i>
+
+                </a>
+
+            </div>
+
+            <p class="mt-4">
+                © 2026 All Rights Reserved. | <a href="#" class="text-light">Privacy Policy</a>
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- ================= TOP BUTTON ================= -->
+
+    <button id="topBtn"
+            class="btn btn-primary">
+
+        ↑
+
+    </button>
+
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+
+        // ================= DARK MODE =================
+
+        function toggleDark(){
+
+            document.body.classList.toggle("dark-mode");
+
+            let isDark =
+                document.body.classList.contains("dark-mode");
+
+            localStorage.setItem("darkMode", isDark);
+
+            document.getElementById("darkBtn").innerHTML =
+                isDark ? "☀️" : "🌙";
+        }
+
+        // ================= LOAD MODE =================
+
+        window.onload = function(){
+
+            let saved =
+                localStorage.getItem("darkMode") === "true";
+
+            if(saved){
+
+                document.body.classList.add("dark-mode");
+
+                document.getElementById("darkBtn").innerHTML =
+                    "☀️";
+            }
+        };
+
+        // ================= TOP BUTTON =================
+
+        let btn =
+            document.getElementById("topBtn");
+
+        window.onscroll = function(){
+
+            btn.style.display =
+                window.scrollY > 200
+                    ? "block"
+                    : "none";
+        };
+
+        btn.onclick = function(){
+
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        };
+
+        // ================= TESTIMONIAL AUTO SLIDE =================
+
+        const myCarousel =
+            document.querySelector('#carouselTesti');
+
+        new bootstrap.Carousel(myCarousel, {
+
+            interval: 3000,
+            ride: 'carousel',
+            pause: false,
+            wrap: true
+
+        });
+
+    </script>
+
+</body>
+
+</html>
